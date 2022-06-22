@@ -33,6 +33,7 @@ Addons
 * EnemyBuffs
 * filters
 * filterless
+* find
 * findALL
 * FPS
 * ibar
