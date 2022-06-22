@@ -2,7 +2,7 @@ This article refers to Ashita and Windower addons and plugins that the developer
 
 Using a prohibited addon or plugin can result in consequences up to and including a ban!
 
-
+***
 Plugins (-not loaded by script)
 --------------
 *Ashitacast
@@ -45,3 +45,4 @@ Addons (
 *timestamp
 *tparty
 *hideconsole
+***
