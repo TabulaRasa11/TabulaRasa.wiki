@@ -1,4 +1,4 @@
-[![Tabula Rasa Beta](https://res.cloudinary.com/marcomontalbano/image/upload/v1655863505/video_to_markdown/images/youtube--Eomz1HsBQyo-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=Eomz1HsBQyo "Tabula Rasa Beta")
+<p style="text-align: center;"> [![Tabula Rasa Beta](https://res.cloudinary.com/marcomontalbano/image/upload/v1655863505/video_to_markdown/images/youtube--Eomz1HsBQyo-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=Eomz1HsBQyo "Tabula Rasa Beta")</p>
 
 Greetings,
 
