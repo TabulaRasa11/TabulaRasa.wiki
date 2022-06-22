@@ -5,44 +5,44 @@ Using a prohibited addon or plugin can result in consequences up to and includin
 ***
 Plugins (-not loaded by script)
 --------------
-*Ashitacast
-*Deeps
-*Duration
-*Gearlock
-*HardwareMouse
-*Minimap
-*Screenshot
-*Shorthand
-*WatchEXP
-*WindowerInput 
-*XIpivot
+* Ashitacast
+* Deeps
+* Duration
+* Gearlock
+* HardwareMouse
+* Minimap
+* Screenshot
+* Shorthand
+* WatchEXP
+* WindowerInput 
+* XIpivot
 
 Addons (
 -------------
-*allmaps
-*Aspect
-*autorespond
-*Battlemod
-*blusets
-*Chatmon
-*checker
-*Claimbar
-*customHud
-*distance
-*drawdistance
-*EnemyBuffs
-*filters
-*filterless
-*findALL
-*FPS
-*ibar
-*instantah
-*links
-*Logs
-*macrofix
-*PartyBuffs
-*recast
-*timestamp
-*tparty
-*hideconsole
+* allmaps
+* Aspect
+* autorespond
+* Battlemod
+* blusets
+* Chatmon
+* checker
+* Claimbar
+* customHud
+* distance
+* drawdistance
+* EnemyBuffs
+* filters
+* filterless
+* findALL
+* FPS
+* ibar
+* instantah
+* links
+* Logs
+* macrofix
+* PartyBuffs
+* recast
+* timestamp
+* tparty
+* hideconsole
 ***
