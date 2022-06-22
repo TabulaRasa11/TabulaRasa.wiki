@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=Eomz1HsBQyo"><img src="https://img.youtube.com/vi/Eomz1HsBQyoE/0.jpg"></a>
+  <a href="https://www.youtube.com/watch?v=Eomz1HsBQyo"></a>
 </div>
 
 Greetings,
