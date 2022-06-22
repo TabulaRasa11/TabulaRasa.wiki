@@ -42,7 +42,11 @@ The global linkshell itself is a useful networking tool, especially for new play
 
 The global linkshell and public chat channels like Say are not the place for any of the following:
 
--Any speech that violates our No Harassment or Hate Speech rule -Political rants -Graphic content of an adult nature -Excessive use of profanity -Antagonistic behavior
+* Any speech that violates our No Harassment or Hate Speech rule 
+* Political rants 
+* Graphic content of an adult nature 
+* Excessive use of profanity 
+* Antagonistic behavior
 
 Individuals that the staff infers are just seeking to cause trouble in general are liable to be jailed pending review and further possible action.
 
