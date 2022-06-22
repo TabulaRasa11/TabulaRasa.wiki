@@ -1,3 +1,5 @@
+[https://www.youtube.com/watch?v=Eomz1HsBQyo](https://www.youtube.com/watch?v=Eomz1HsBQyo)
+
 Greetings,
 
 We would like to welcome you to our new server, Tabula Rasa!
