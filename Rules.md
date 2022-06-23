@@ -10,27 +10,27 @@ Installation: Retail client
 
 Our website https://tabularasaxi.com/ Create an account, search our database of information, use the unstuck feature, and manage your Auction House listings.
 
-Server Rules
+**Server Rules**
 
 The Staff & Moderation team reserves the right to enforce the rules & punishment as they see fit at their own discretion. With this knowledge, please do your best to abide by the rules located below
 
 Key Server Rules -No harassment or hate speech. -No cheating / automation. -No holding of NMs. -Absolutely no RMT involvement. -No actions or activities that could harm the server, staff, or players
 
-No Cheating
+**No Cheating**
 
 People like to play the dumb card or push the grayline. Cheating is cheating, even if it does not directly harm others.
 
 Some common examples include: -tools to automate in-game actions -speed adjustment or POS hacks -tools that automate crafting
 
-No holding of NMs
+**No holding of NMs**
 
 No griefing and excessive holding at HNM's, IE: no pulling mobs ontop of the killing group, no holding an HNM for an excessive amount of time. you must be able to gather a viable kill comp and have them on the way out to be able to hold an hnm
 
-No RMT
+**No RMT**
 
 No real-life currency is to be traded for any in-game currency, accounts, activity, or items Period.
 
-Harassment, Doxxing, Stalking
+**Harassment, Doxxing, Stalking**
 
 If an activity in or outside the game will negatively affect TR, including its staff, server, or players. This Infraction can include termination of accounts or banning of your IP. so please be respectful.
 
@@ -52,7 +52,7 @@ Individuals that the staff infers are just seeking to cause trouble in general a
 
 Players are permitted to create linkshells and set their own rules, provided they do not violate our No Harassment or Hate Speech rule.
 
-In Conclusion
+**In Conclusion**
 
 By playing on this server and using Tabula Rasa's services, you are agreeing to abide by the above Please read and familiarize yourself with the rules and information above Ignorance of the rules & guidelines of TR Server, Discord, Website, and all affiliated resources/pages does not excuse violations.
 
