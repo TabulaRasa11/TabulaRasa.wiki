@@ -24,7 +24,7 @@ Some common examples include: -tools to automate in-game actions -speed adjustme
 
 No holding of NMs
 
-No one is permitted to hold monsters longer than a reasonable amount of time (10 minutes). You may not drag it far from its spawn point, either. Keep it within 2-3 squares of its spawn location on the map. If the mob turns yellow, and someone else claims it. Adjust your strategy or prepare better in advance next time.
+No one is permitted to hold monsters longer than a reasonable amount of time. You may not drag it far from its spawn point, either. Keep it within 2-3 squares of its spawn location on the map. If the mob turns yellow, and someone else claims it. Adjust your strategy or prepare better in advance next time.
 
 No RMT
 
