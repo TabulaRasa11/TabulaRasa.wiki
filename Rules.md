@@ -24,7 +24,7 @@ Some common examples include: -tools to automate in-game actions -speed adjustme
 
 No holding of NMs
 
-No one is permitted to hold monsters longer than a reasonable amount of time. You may not drag it far from its spawn point, either. Keep it within 2-3 squares of its spawn location on the map. If the mob turns yellow, and someone else claims it. Adjust your strategy or prepare better in advance next time.
+No griefing and excessive holding at HNM's, IE: no pulling mobs ontop of the killing group, no holding an HNM for an excessive amount of time. you must be able to gather a viable kill comp and have them on the way out to be able to hold an hnm
 
 No RMT
 
