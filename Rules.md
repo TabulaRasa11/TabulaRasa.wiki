@@ -6,10 +6,6 @@ Please read and familiarize yourself with the rules and information below Ignora
 
 Server Rules & Some useful items for new players to look at are below
 
-Installation: Retail client
-
-Our website https://tabularasaxi.com/ Create an account, search our database of information, use the unstuck feature, and manage your Auction House listings.
-
 **Server Rules**
 
 The Staff & Moderation team reserves the right to enforce the rules & punishment as they see fit at their own discretion. With this knowledge, please do your best to abide by the rules located below
