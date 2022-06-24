@@ -50,7 +50,7 @@ Players are permitted to create linkshells and set their own rules, provided the
 
 **No Market Manipulation**
 
-No artificial market manipulation
+No artificial market manipulation. 
 Flooding market history, Socket puppeting, etc.
 
 **In Conclusion**
