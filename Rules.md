@@ -48,6 +48,11 @@ Individuals that the staff infers are just seeking to cause trouble in general a
 
 Players are permitted to create linkshells and set their own rules, provided they do not violate our No Harassment or Hate Speech rule.
 
+**No Market Manipulation**
+
+No artificial market manipulation
+Flooding market history, Socket puppeting, etc.
+
 **In Conclusion**
 
 By playing on this server and using Tabula Rasa's services, you are agreeing to abide by the above Please read and familiarize yourself with the rules and information above Ignorance of the rules & guidelines of TR Server, Discord, Website, and all affiliated resources/pages does not excuse violations.
